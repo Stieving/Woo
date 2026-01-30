@@ -1,7 +1,0 @@
-wp-admin/
-wp-includes/
-/index.php
-/xmlrpc.php
-/wp-*.php
-!/wp-content/
-/wp-content/uploads/ 
