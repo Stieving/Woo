@@ -1,0 +1,55 @@
+/* Vertical Gallery Fix */
+/* --- Vertical Gallery Container --- */
+.woocommerce-product-gallery {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    flex-direction: row !important; /* Forces thumbnails and main image side-by-side */
+    gap: 20px !important;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* --- Vertical Thumbnails (The Navigation) --- */
+
+
+.woocommerce-product-gallery .flex-control-nav {
+    display: flex !important;
+    flex-direction: column !important; /* Stack thumbnails vertically */
+    width: 80px !important;            /* Fixed width for the thumbnail column */
+    gap: 12px !important;
+    order: 1 !important;               /* Position column on the left */
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.woocommerce-product-gallery .flex-control-nav li {
+    width: 100% !important;
+    margin: 0 !important;
+}
+
+.woocommerce-product-gallery .flex-control-nav img {
+    width: 100% !important;
+    height: auto !important;
+    cursor: pointer;
+    border-radius: 4px;
+    opacity: 0.5; 
+    transition: opacity 0.2s ease;
+}
+
+.woocommerce-product-gallery .flex-control-nav img.flex-active {
+    opacity: 1;
+}
+
+/* --- Main Image Viewport --- */
+.woocommerce-product-gallery .flex-viewport {
+    flex-grow: 1 !important;
+    order: 2 !important;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.woocommerce-product-gallery__trigger {
+    display: none !important; 
+}
