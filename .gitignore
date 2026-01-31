@@ -1,0 +1,16 @@
+# Ignore WordPress Core
+/wp-admin/
+/wp-includes/
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/cache/
+/*.php
+/.htaccess
+/license.txt
+/readme.html
+/wp-config-sample.php
+
+# Keep your work
+!/wp-content/
+!/wp-content/themes/
+!/wp-content/plugins/
